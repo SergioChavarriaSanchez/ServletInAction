@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+    <style>
+        form {
+            margin: 50px auto;
+            width: 300px;
+        }
+
+        body{
+            text-align: center;
+            
+            font-family: sans-serif;
+            background: radial-gradient(circle, white 30%, turquoise 100%);
+        }
+
+        h1{
+            margin-top: 120px;
+            text-align: center;
+        }
+
+    </style>
+    <head>
+        <title>Servlet in action - Sergio</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+
+        <h1>Please Complete the Form.</h1>
+
+        <form action="FormularioServlet">
+            <label for="fname">Full name:</label><br>
+            <input type="text" id="txtName" name="txtName"><br>
+            <label for="fage">Age:</label><br>
+            <input type="number" id="txtAge" name="txtAge"><br>
+            <label for="correo">Email:</label><br>
+            <input type="email" id="txtEmail" name="txtEmail"><br><br>
+            <input type="submit" value="Submit">
+        </form>
+
+    </body>
+</html>
